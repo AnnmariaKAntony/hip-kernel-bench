@@ -1,0 +1,16 @@
+{
+  "run_name": "hip_level2_20260308_195930",
+  "level": 2,
+  "total_problems": 100,
+  "successes": 76,
+  "success_rate": 0.76,
+  "model": "vertex_ai/gemini-2.5-flash",
+  "gpu_arch": "gfx950",
+  "max_attempts": 8,
+  "store_summary": {
+    "total": 76,
+    "avg_speedup": 1.0471021801692615,
+    "max_speedup": 1.6965226554267652,
+    "avg_attempts": 1.6842105263157894
+  }
+}
